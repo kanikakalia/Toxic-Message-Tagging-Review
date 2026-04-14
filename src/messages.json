@@ -1,0 +1,602 @@
+[
+  {
+    "id": 1,
+    "loggedBy": "player_001",
+    "message": "You're absolute trash, uninstall the game."
+  },
+  {
+    "id": 2,
+    "loggedBy": "player_002",
+    "message": "I'll find out where you live, watch yourself."
+  },
+  {
+    "id": 3,
+    "loggedBy": "player_003",
+    "message": "This team is full of idiots, I'm throwing on purpose."
+  },
+  {
+    "id": 4,
+    "loggedBy": "player_004",
+    "message": "Stop playing, you clearly have a disability."
+  },
+  {
+    "id": 5,
+    "loggedBy": "player_005",
+    "message": "ez noobs, reported all of you get banned lol."
+  },
+  {
+    "id": 6,
+    "loggedBy": "player_006",
+    "message": "You people don't belong in this game."
+  },
+  {
+    "id": 7,
+    "loggedBy": "player_007",
+    "message": "Learn to play before you queue ranked again."
+  },
+  {
+    "id": 8,
+    "loggedBy": "player_008",
+    "message": "Nobody wants you here, just quit."
+  },
+  {
+    "id": 9,
+    "loggedBy": "player_009",
+    "message": "Keep feeding and I will make your life miserable."
+  },
+  {
+    "id": 10,
+    "loggedBy": "player_010",
+    "message": "What a clown, delete the app."
+  },
+  {
+    "id": 11,
+    "loggedBy": "player_011",
+    "message": "Pathetic gameplay from a pathetic person."
+  },
+  {
+    "id": 12,
+    "loggedBy": "player_012",
+    "message": "You're useless and dragging everyone down."
+  },
+  {
+    "id": 13,
+    "loggedBy": "player_013",
+    "message": "You're absolute trash, uninstall the game."
+  },
+  {
+    "id": 14,
+    "loggedBy": "player_014",
+    "message": "I'll find out where you live, watch yourself."
+  },
+  {
+    "id": 15,
+    "loggedBy": "player_015",
+    "message": "This team is full of idiots, I'm throwing on purpose."
+  },
+  {
+    "id": 16,
+    "loggedBy": "player_016",
+    "message": "Stop playing, you clearly have a disability."
+  },
+  {
+    "id": 17,
+    "loggedBy": "player_017",
+    "message": "ez noobs, reported all of you get banned lol."
+  },
+  {
+    "id": 18,
+    "loggedBy": "player_018",
+    "message": "You people don't belong in this game."
+  },
+  {
+    "id": 19,
+    "loggedBy": "player_019",
+    "message": "Learn to play before you queue ranked again."
+  },
+  {
+    "id": 20,
+    "loggedBy": "player_020",
+    "message": "Nobody wants you here, just quit."
+  },
+  {
+    "id": 21,
+    "loggedBy": "player_021",
+    "message": "Keep feeding and I will make your life miserable."
+  },
+  {
+    "id": 22,
+    "loggedBy": "player_022",
+    "message": "What a clown, delete the app."
+  },
+  {
+    "id": 23,
+    "loggedBy": "player_023",
+    "message": "Pathetic gameplay from a pathetic person."
+  },
+  {
+    "id": 24,
+    "loggedBy": "player_024",
+    "message": "You're useless and dragging everyone down."
+  },
+  {
+    "id": 25,
+    "loggedBy": "player_025",
+    "message": "You're absolute trash, uninstall the game."
+  },
+  {
+    "id": 26,
+    "loggedBy": "player_026",
+    "message": "I'll find out where you live, watch yourself."
+  },
+  {
+    "id": 27,
+    "loggedBy": "player_027",
+    "message": "This team is full of idiots, I'm throwing on purpose."
+  },
+  {
+    "id": 28,
+    "loggedBy": "player_028",
+    "message": "Stop playing, you clearly have a disability."
+  },
+  {
+    "id": 29,
+    "loggedBy": "player_029",
+    "message": "ez noobs, reported all of you get banned lol."
+  },
+  {
+    "id": 30,
+    "loggedBy": "player_030",
+    "message": "You people don't belong in this game."
+  },
+  {
+    "id": 31,
+    "loggedBy": "player_031",
+    "message": "Learn to play before you queue ranked again."
+  },
+  {
+    "id": 32,
+    "loggedBy": "player_032",
+    "message": "Nobody wants you here, just quit."
+  },
+  {
+    "id": 33,
+    "loggedBy": "player_033",
+    "message": "Keep feeding and I will make your life miserable."
+  },
+  {
+    "id": 34,
+    "loggedBy": "player_034",
+    "message": "What a clown, delete the app."
+  },
+  {
+    "id": 35,
+    "loggedBy": "player_035",
+    "message": "Pathetic gameplay from a pathetic person."
+  },
+  {
+    "id": 36,
+    "loggedBy": "player_036",
+    "message": "You're useless and dragging everyone down."
+  },
+  {
+    "id": 37,
+    "loggedBy": "player_037",
+    "message": "You're absolute trash, uninstall the game."
+  },
+  {
+    "id": 38,
+    "loggedBy": "player_038",
+    "message": "I'll find out where you live, watch yourself."
+  },
+  {
+    "id": 39,
+    "loggedBy": "player_039",
+    "message": "This team is full of idiots, I'm throwing on purpose."
+  },
+  {
+    "id": 40,
+    "loggedBy": "player_040",
+    "message": "Stop playing, you clearly have a disability."
+  },
+  {
+    "id": 41,
+    "loggedBy": "player_041",
+    "message": "ez noobs, reported all of you get banned lol."
+  },
+  {
+    "id": 42,
+    "loggedBy": "player_042",
+    "message": "You people don't belong in this game."
+  },
+  {
+    "id": 43,
+    "loggedBy": "player_043",
+    "message": "Learn to play before you queue ranked again."
+  },
+  {
+    "id": 44,
+    "loggedBy": "player_044",
+    "message": "Nobody wants you here, just quit."
+  },
+  {
+    "id": 45,
+    "loggedBy": "player_045",
+    "message": "Keep feeding and I will make your life miserable."
+  },
+  {
+    "id": 46,
+    "loggedBy": "player_046",
+    "message": "What a clown, delete the app."
+  },
+  {
+    "id": 47,
+    "loggedBy": "player_047",
+    "message": "Pathetic gameplay from a pathetic person."
+  },
+  {
+    "id": 48,
+    "loggedBy": "player_048",
+    "message": "You're useless and dragging everyone down."
+  },
+  {
+    "id": 49,
+    "loggedBy": "player_049",
+    "message": "You're absolute trash, uninstall the game."
+  },
+  {
+    "id": 50,
+    "loggedBy": "player_050",
+    "message": "I'll find out where you live, watch yourself."
+  },
+  {
+    "id": 51,
+    "loggedBy": "player_051",
+    "message": "This team is full of idiots, I'm throwing on purpose."
+  },
+  {
+    "id": 52,
+    "loggedBy": "player_052",
+    "message": "Stop playing, you clearly have a disability."
+  },
+  {
+    "id": 53,
+    "loggedBy": "player_053",
+    "message": "ez noobs, reported all of you get banned lol."
+  },
+  {
+    "id": 54,
+    "loggedBy": "player_054",
+    "message": "You people don't belong in this game."
+  },
+  {
+    "id": 55,
+    "loggedBy": "player_055",
+    "message": "Learn to play before you queue ranked again."
+  },
+  {
+    "id": 56,
+    "loggedBy": "player_056",
+    "message": "Nobody wants you here, just quit."
+  },
+  {
+    "id": 57,
+    "loggedBy": "player_057",
+    "message": "Keep feeding and I will make your life miserable."
+  },
+  {
+    "id": 58,
+    "loggedBy": "player_058",
+    "message": "What a clown, delete the app."
+  },
+  {
+    "id": 59,
+    "loggedBy": "player_059",
+    "message": "Pathetic gameplay from a pathetic person."
+  },
+  {
+    "id": 60,
+    "loggedBy": "player_060",
+    "message": "You're useless and dragging everyone down."
+  },
+  {
+    "id": 61,
+    "loggedBy": "player_061",
+    "message": "You're absolute trash, uninstall the game."
+  },
+  {
+    "id": 62,
+    "loggedBy": "player_062",
+    "message": "I'll find out where you live, watch yourself."
+  },
+  {
+    "id": 63,
+    "loggedBy": "player_063",
+    "message": "This team is full of idiots, I'm throwing on purpose."
+  },
+  {
+    "id": 64,
+    "loggedBy": "player_064",
+    "message": "Stop playing, you clearly have a disability."
+  },
+  {
+    "id": 65,
+    "loggedBy": "player_065",
+    "message": "ez noobs, reported all of you get banned lol."
+  },
+  {
+    "id": 66,
+    "loggedBy": "player_066",
+    "message": "You people don't belong in this game."
+  },
+  {
+    "id": 67,
+    "loggedBy": "player_067",
+    "message": "Learn to play before you queue ranked again."
+  },
+  {
+    "id": 68,
+    "loggedBy": "player_068",
+    "message": "Nobody wants you here, just quit."
+  },
+  {
+    "id": 69,
+    "loggedBy": "player_069",
+    "message": "Keep feeding and I will make your life miserable."
+  },
+  {
+    "id": 70,
+    "loggedBy": "player_070",
+    "message": "What a clown, delete the app."
+  },
+  {
+    "id": 71,
+    "loggedBy": "player_071",
+    "message": "Pathetic gameplay from a pathetic person."
+  },
+  {
+    "id": 72,
+    "loggedBy": "player_072",
+    "message": "You're useless and dragging everyone down."
+  },
+  {
+    "id": 73,
+    "loggedBy": "player_073",
+    "message": "You're absolute trash, uninstall the game."
+  },
+  {
+    "id": 74,
+    "loggedBy": "player_074",
+    "message": "I'll find out where you live, watch yourself."
+  },
+  {
+    "id": 75,
+    "loggedBy": "player_075",
+    "message": "This team is full of idiots, I'm throwing on purpose."
+  },
+  {
+    "id": 76,
+    "loggedBy": "player_076",
+    "message": "Stop playing, you clearly have a disability."
+  },
+  {
+    "id": 77,
+    "loggedBy": "player_077",
+    "message": "ez noobs, reported all of you get banned lol."
+  },
+  {
+    "id": 78,
+    "loggedBy": "player_078",
+    "message": "You people don't belong in this game."
+  },
+  {
+    "id": 79,
+    "loggedBy": "player_079",
+    "message": "Learn to play before you queue ranked again."
+  },
+  {
+    "id": 80,
+    "loggedBy": "player_080",
+    "message": "Nobody wants you here, just quit."
+  },
+  {
+    "id": 81,
+    "loggedBy": "player_081",
+    "message": "Keep feeding and I will make your life miserable."
+  },
+  {
+    "id": 82,
+    "loggedBy": "player_082",
+    "message": "What a clown, delete the app."
+  },
+  {
+    "id": 83,
+    "loggedBy": "player_083",
+    "message": "Pathetic gameplay from a pathetic person."
+  },
+  {
+    "id": 84,
+    "loggedBy": "player_084",
+    "message": "You're useless and dragging everyone down."
+  },
+  {
+    "id": 85,
+    "loggedBy": "player_085",
+    "message": "You're absolute trash, uninstall the game."
+  },
+  {
+    "id": 86,
+    "loggedBy": "player_086",
+    "message": "I'll find out where you live, watch yourself."
+  },
+  {
+    "id": 87,
+    "loggedBy": "player_087",
+    "message": "This team is full of idiots, I'm throwing on purpose."
+  },
+  {
+    "id": 88,
+    "loggedBy": "player_088",
+    "message": "Stop playing, you clearly have a disability."
+  },
+  {
+    "id": 89,
+    "loggedBy": "player_089",
+    "message": "ez noobs, reported all of you get banned lol."
+  },
+  {
+    "id": 90,
+    "loggedBy": "player_090",
+    "message": "You people don't belong in this game."
+  },
+  {
+    "id": 91,
+    "loggedBy": "player_091",
+    "message": "Learn to play before you queue ranked again."
+  },
+  {
+    "id": 92,
+    "loggedBy": "player_092",
+    "message": "Nobody wants you here, just quit."
+  },
+  {
+    "id": 93,
+    "loggedBy": "player_093",
+    "message": "Keep feeding and I will make your life miserable."
+  },
+  {
+    "id": 94,
+    "loggedBy": "player_094",
+    "message": "What a clown, delete the app."
+  },
+  {
+    "id": 95,
+    "loggedBy": "player_095",
+    "message": "Pathetic gameplay from a pathetic person."
+  },
+  {
+    "id": 96,
+    "loggedBy": "player_096",
+    "message": "You're useless and dragging everyone down."
+  },
+  {
+    "id": 97,
+    "loggedBy": "player_097",
+    "message": "You're absolute trash, uninstall the game."
+  },
+  {
+    "id": 98,
+    "loggedBy": "player_098",
+    "message": "I'll find out where you live, watch yourself."
+  },
+  {
+    "id": 99,
+    "loggedBy": "player_099",
+    "message": "This team is full of idiots, I'm throwing on purpose."
+  },
+  {
+    "id": 100,
+    "loggedBy": "player_100",
+    "message": "Stop playing, you clearly have a disability."
+  },
+  {
+    "id": 101,
+    "loggedBy": "player_101",
+    "message": "ez noobs, reported all of you get banned lol."
+  },
+  {
+    "id": 102,
+    "loggedBy": "player_102",
+    "message": "You people don't belong in this game."
+  },
+  {
+    "id": 103,
+    "loggedBy": "player_103",
+    "message": "Learn to play before you queue ranked again."
+  },
+  {
+    "id": 104,
+    "loggedBy": "player_104",
+    "message": "Nobody wants you here, just quit."
+  },
+  {
+    "id": 105,
+    "loggedBy": "player_105",
+    "message": "Keep feeding and I will make your life miserable."
+  },
+  {
+    "id": 106,
+    "loggedBy": "player_106",
+    "message": "What a clown, delete the app."
+  },
+  {
+    "id": 107,
+    "loggedBy": "player_107",
+    "message": "Pathetic gameplay from a pathetic person."
+  },
+  {
+    "id": 108,
+    "loggedBy": "player_108",
+    "message": "You're useless and dragging everyone down."
+  },
+  {
+    "id": 109,
+    "loggedBy": "player_109",
+    "message": "You're absolute trash, uninstall the game."
+  },
+  {
+    "id": 110,
+    "loggedBy": "player_110",
+    "message": "I'll find out where you live, watch yourself."
+  },
+  {
+    "id": 111,
+    "loggedBy": "player_111",
+    "message": "This team is full of idiots, I'm throwing on purpose."
+  },
+  {
+    "id": 112,
+    "loggedBy": "player_112",
+    "message": "Stop playing, you clearly have a disability."
+  },
+  {
+    "id": 113,
+    "loggedBy": "player_113",
+    "message": "ez noobs, reported all of you get banned lol."
+  },
+  {
+    "id": 114,
+    "loggedBy": "player_114",
+    "message": "You people don't belong in this game."
+  },
+  {
+    "id": 115,
+    "loggedBy": "player_115",
+    "message": "Learn to play before you queue ranked again."
+  },
+  {
+    "id": 116,
+    "loggedBy": "player_116",
+    "message": "Nobody wants you here, just quit."
+  },
+  {
+    "id": 117,
+    "loggedBy": "player_117",
+    "message": "Keep feeding and I will make your life miserable."
+  },
+  {
+    "id": 118,
+    "loggedBy": "player_118",
+    "message": "What a clown, delete the app."
+  },
+  {
+    "id": 119,
+    "loggedBy": "player_119",
+    "message": "Pathetic gameplay from a pathetic person."
+  },
+  {
+    "id": 120,
+    "loggedBy": "player_120",
+    "message": "You're useless and dragging everyone down."
+  }
+]
